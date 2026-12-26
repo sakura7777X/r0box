@@ -4,7 +4,11 @@
 
 ## 下载
 
-打开[下载页](https://github.com/sakura7777X/r0box/releases/latest)，在“Assets”下面点 **FolderVault-1.0.3.zip**（约 90 MB）。不要点“Source code”，那是给写程序的人看的。
+**[点这里下载 FolderVault-1.0.3.zip](https://github.com/sakura7777X/r0box/raw/download/FolderVault-1.0.3.zip)**（约 90 MB，点了就开始下）。
+
+不要点绿色的“Code”里的“Download ZIP”，那是给写程序的人看的源代码，装不了。
+
+想核对文件有没有下坏的，它的指纹（SHA-256）是 `9d98c6ac47f1d0bbf24d9eb17a213739669a5cdb877304f1011a817592371214`。
 
 ## 第一次用
 
